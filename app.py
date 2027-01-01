@@ -9,7 +9,7 @@ st.set_page_config(
     layout="centered"
 )
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://upi-fraud-detector-gb17.onrender.com/predict"
 
 
 # Application heading
