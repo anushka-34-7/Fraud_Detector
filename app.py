@@ -9,7 +9,7 @@ st.set_page_config(
     layout="centered"
 )
 
-API_URL = "https://upi-fraud-detector-gb17.onrender.com/predict"
+API_URL = "https://fraud-detector-gu7p.onrender.com/predict"
 
 
 # Application heading
